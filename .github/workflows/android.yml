@@ -27,7 +27,7 @@ jobs:
           gradle-version: "8.9"
 
       - name: Extract project
-        run: unzip -q CirculoClick_GitHub_Corregido.zip -d project
+        run: unzip -q CirculoClick_GitHub_Minimal_1_2.zip -d project
 
       - name: Build APK
         run: gradle -p project --no-daemon :app:assembleDebug
